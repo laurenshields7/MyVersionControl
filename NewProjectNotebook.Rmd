@@ -8,3 +8,14 @@ output: html_notebook
 plot(mtcars$mpg,mtcars$wt)
 
 ```
+
+# Practicing my R Skills
+This notebook is me demonstrating skills ive learnt this semester.
+
+```{r}
+numbers<-c(1,2,3,4,5)
+numbers
+
+```
+
+
