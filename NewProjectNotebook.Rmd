@@ -17,5 +17,13 @@ numbers<-c(1,2,3,4,5)
 numbers
 
 ```
+# Basic Calculations
+```{r}
+mean(numbers)
+sd(numbers)
+```
+
+
+
 
 
